@@ -103,6 +103,7 @@ A list of awesome researchers and papers about disaggregated memory.
 | 2025 | NSDI | [Beehive: A Scalable Disaggregated Memory Runtime Exploiting Asynchrony of Multithreaded Programs](https://www.usenix.org/conference/nsdi25/presentation/li-quanxi) | [link](https://github.com/ICTPLSys/Beehive) |
 | 2025 | NSDI | [Eden: Developer-Friendly Application-Integrated Far Memory](https://www.usenix.org/conference/nsdi25/presentation/yelam) | [link](https://github.com/eden-ucsd-vmware/eden) |
 | 2026 | ASPLOS | [A Programming Model for Disaggregated Memory over CXL](https://dl.acm.org/doi/10.1145/3779212.3790121) |  |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - |
 
 ## Parallel Data Structures
 | Year | Conf.   | Paper                                                                                                                                                        | Code                                          |
